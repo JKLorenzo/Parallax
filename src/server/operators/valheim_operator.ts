@@ -14,6 +14,6 @@ export default class ValheimOperator extends ServerOperator {
   }
 
   parseReady(log: string): boolean {
-    return Utils.hasAny(log, 'Game server connected');
+    return Utils.hasAll(log, ['Session "', '" registered with join code ']);
   }
 }
